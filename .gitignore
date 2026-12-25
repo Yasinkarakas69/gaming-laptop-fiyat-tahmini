@@ -1,0 +1,12 @@
+# Ham ve işlenmiş veri setleri (depo kuralları gereği hariç tutulur)
+final_cleaned_dataset.csv
+sonuc/kullanilan_veri.csv
+
+# Python ve PyTest önbellek dosyaları
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter / Colab geçici dosyaları
+.ipynb_checkpoints/
